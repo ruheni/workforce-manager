@@ -27,7 +27,7 @@
     "bcryptjs": "^2.4.3",
     "eslint": "8.41.0",
     "eslint-config-next": "13.4.4",
-    "next": "^13.4.12",
+    "next": "^16.0.10",
     "next-auth": "^4.22.1",
     "nodemailer": "^6.9.4",
     "postcss": "8.4.23",
